@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://leonardodeoliveira.pro">Portfólio</a> &nbsp;|&nbsp;
   <a href="https://www.youtube.com/@leonardodeoliveirapro">YouTube</a> &nbsp;|&nbsp;
-  <a href="https://x.com/leonardodeoliveirapro">Twitter</a>
+  <a href="https://www.instagram.com/leonardodeoliveira.pro/">Instagram</a>
 </p>
 
 ---

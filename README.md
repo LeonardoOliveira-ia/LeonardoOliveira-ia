@@ -27,6 +27,16 @@ Também mostro o processo no [YouTube](https://www.youtube.com/@leonardodeolivei
 
 ---
 
+### Sites interativos e animados
+
+Modelagem e criação de sites interativos e animados, para marcas que querem uma presença mais envolvente e memorável. Demonstração rodando ao vivo:
+
+- **[Lumina Insights](https://leonardodeoliveira.pro/projetos/lumina-insights/)**: home animada com animações Rive, rolagem e micro-interações, feita como estudo de interface.
+
+Veja todas as [demonstrações na galeria](https://leonardodeoliveira.pro/projetos).
+
+---
+
 ### Tecnologias
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)

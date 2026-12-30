@@ -1,34 +1,33 @@
-<!-- BANNER: troque a URL abaixo pela sua imagem do Pinterest (veja instruções no final / na conversa) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC3B8,100:B87333&height=200&section=header&text=Leonardo%20de%20Oliveira&fontColor=ffffff&fontSize=42&desc=Desenvolvedor%20%C2%B7%20Criador%20de%20produtos%20digitais&descSize=18&descAlignY=62" alt="banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC3B8,100:B87333&height=200&section=header&text=Leonardo%20de%20Oliveira&fontColor=ffffff&fontSize=42&desc=Automa%C3%A7%C3%B5es,%20integra%C3%A7%C3%B5es%20e%20produtos%20digitais&descSize=18&descAlignY=62" alt="banner" width="100%" />
 </p>
 
-<h1 align="center">Olá, eu sou o Leonardo 👋</h1>
+<h1 align="center">Leonardo de Oliveira</h1>
 
 <p align="center">
-  Desenvolvedor e criador de produtos digitais — do código ao vídeo no YouTube.
+  Crio software, sites e automações para vendas: do atendimento no WhatsApp aos agentes de IA, da integração de CRM à captação de leads.
 </p>
 
 <p align="center">
-  <a href="https://leonardodeoliveira.pro">🌐 Portfólio</a> ·
-  <a href="https://www.youtube.com/@leonardodeoliveirapro">▶️ YouTube</a> ·
-  <a href="https://x.com/leonardodeoliveirapro">𝕏 Twitter</a>
+  <a href="https://leonardodeoliveira.pro">Portfólio</a> &nbsp;|&nbsp;
+  <a href="https://www.youtube.com/@leonardodeoliveirapro">YouTube</a> &nbsp;|&nbsp;
+  <a href="https://x.com/leonardodeoliveirapro">Twitter</a>
 </p>
 
 ---
 
-### 🚀 O que eu construo
+### O que eu construo
 
-- 🟩 **[Foi Enviado](https://foienviado.com)** — SaaS de WhatsApp: gestão de grupos, inbox, automações e campanhas.
-- 📝 **[GumForms](https://gumforms.com)** — plataforma de formulários com planos, integrações (Google Sheets, Calendar) e lançamento global.
-- 🛍️ **e-hope** — assistente de IA por voz para donos de e-commerce (Mercado Livre, Shopee).
-- 🎨 **Portfólio 3D** — site pessoal com cena 3D rodando no navegador.
+- **[Foi Enviado](https://foienviado.com)**: SaaS de WhatsApp com gestão de grupos, inbox, automações e campanhas.
+- **[GumForms](https://gumforms.com)**: plataforma de formulários com planos, integrações (Google Sheets, Calendar) e lançamento global.
+- **[e-hope](https://e-hope.vercel.app)**: assistente de IA por voz para donos de e-commerce (Mercado Livre, Shopee).
+- **[Portfólio 3D](https://leonardodeoliveira.pro)**: site pessoal com cena 3D rodando no navegador.
 
-Também gravo o processo no [YouTube](https://www.youtube.com/@leonardodeoliveirapro), mostrando como cada projeto é feito na prática.
+Também mostro o processo no [YouTube](https://www.youtube.com/@leonardodeoliveirapro), com cada projeto feito na prática.
 
 ---
 
-### 🧰 Tecnologias
+### Tecnologias
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -41,19 +40,15 @@ Também gravo o processo no [YouTube](https://www.youtube.com/@leonardodeoliveir
 
 ---
 
-### 📊 GitHub em números
+### GitHub em números
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=LeonardoOliveira-ia&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoOliveira-ia&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LeonardoOliveira-ia&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência" />
-</p>
-
 ---
 
 <p align="center">
-  <i>Qualidade acima de velocidade — feito com calma, do jeito certo.</i>
+  <i>Qualidade acima de velocidade: feito com calma, do jeito certo.</i>
 </p>

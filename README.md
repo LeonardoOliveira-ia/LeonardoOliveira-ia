@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://leonardodeoliveira.pro">Portfólio</a> &nbsp;|&nbsp;
-  <a href="https://www.youtube.com/@leonardodeoliveirapro">YouTube</a> &nbsp;|&nbsp;
-  <a href="https://www.instagram.com/leonardodeoliveira.pro/">Instagram</a>
+  <a href="https://www.youtube.com/@leonardodeoliveirapro"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/leonardodeoliveira.pro/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---

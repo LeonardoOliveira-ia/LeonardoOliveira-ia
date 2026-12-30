@@ -40,15 +40,6 @@ Também mostro o processo no [YouTube](https://www.youtube.com/@leonardodeolivei
 
 ---
 
-### GitHub em números
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LeonardoOliveira-ia&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoOliveira-ia&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens" />
-</p>
-
----
-
 <p align="center">
   <i>Qualidade acima de velocidade: feito com calma, do jeito certo.</i>
 </p>

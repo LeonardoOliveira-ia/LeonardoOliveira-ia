@@ -5,7 +5,7 @@
 <h1 align="center">Leonardo de Oliveira</h1>
 
 <p align="center">
-  Crio software, sites e automações para vendas: do atendimento no WhatsApp aos agentes de IA, da integração de CRM à captação de leads.
+  Crio software, sites e automações que ajudam empresas a vender mais: do atendimento no WhatsApp aos agentes de IA, da integração de CRM à captação de leads.
 </p>
 
 <p align="center">
@@ -18,12 +18,10 @@
 
 ### O que eu construo
 
-- **[Foi Enviado](https://foienviado.com)**: SaaS de WhatsApp com gestão de grupos, inbox, automações e campanhas.
-- **[GumForms](https://gumforms.com)**: plataforma de formulários com planos, integrações (Google Sheets, Calendar) e lançamento global.
-- **[e-hope](https://e-hope.vercel.app)**: assistente de IA por voz para donos de e-commerce (Mercado Livre, Shopee).
-- **[Portfólio 3D](https://leonardodeoliveira.pro)**: site pessoal com cena 3D rodando no navegador.
-
-Também mostro o processo no [YouTube](https://www.youtube.com/@leonardodeoliveirapro), com cada projeto feito na prática.
+- **[Foi Enviado](https://foienviado.com)**: o WhatsApp da empresa atendendo e vendendo pela API oficial da Meta, sem o risco de bloqueio dos apps não oficiais.
+- **[GumForms](https://gumforms.com/lp)**: formulários que transformam visitas em contatos, com planos, integrações (Google Sheets, Calendar) e versão em três idiomas.
+- **[e-hope](https://e-hope.vercel.app)**: assistente de IA por voz que ajuda donos de e-commerce a acompanhar vendas e perguntas no Mercado Livre e na Shopee.
+- **[Portfólio 3D](https://leonardodeoliveira.pro)**: meu site pessoal, com cena 3D rodando no navegador.
 
 ---
 
@@ -32,8 +30,6 @@ Também mostro o processo no [YouTube](https://www.youtube.com/@leonardodeolivei
 Modelagem e criação de sites interativos e animados, para marcas que querem uma presença mais envolvente e memorável. Demonstração rodando ao vivo:
 
 - **[Lumina Insights](https://leonardodeoliveira.pro/projetos/lumina-insights/)**: home animada com animações Rive, rolagem e micro-interações, feita como estudo de interface.
-
-Veja todas as [demonstrações na galeria](https://leonardodeoliveira.pro/projetos).
 
 ---
 
